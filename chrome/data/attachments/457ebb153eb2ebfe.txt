@@ -1,0 +1,140 @@
+2026-11-30 10:57:54 | INFO     | Conftest                       | ======================================================================
+2026-11-30 10:57:54 | INFO     | Conftest                       | TEST START -> test_missing_first_name
+2026-11-30 10:57:54 | INFO     | Conftest                       | ======================================================================
+2026-11-30 10:57:54 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-11-30 10:57:54 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-11-30 10:57:54 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-11-30 10:57:55 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-11-30 10:57:55 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-11-30 10:57:55 | INFO     | LoginPage                      | CLICK -> Login button
+2026-11-30 10:57:55 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-11-30 10:57:55 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-11-30 10:58:16 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-11-30 10:58:16 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x5d3ee9ae708a <unknown>
+#1 0x5d3ee92da935 <unknown>
+#2 0x5d3ee931bdd1 <unknown>
+#3 0x5d3ee931bfc1 <unknown>
+#4 0x5d3ee935a464 <unknown>
+#5 0x5d3ee9358ae3 <unknown>
+#6 0x5d3ee93583f1 <unknown>
+#7 0x5d3ee9312c27 <unknown>
+#8 0x5d3ee9311f3e <unknown>
+#9 0x5d3ee9312a11 <unknown>
+#10 0x5d3ee9aa8a3c <unknown>
+#11 0x5d3ee9aa727b <unknown>
+#12 0x5d3ee9a91f25 <unknown>
+#13 0x5d3ee9aa7eaa <unknown>
+#14 0x5d3ee9a7a3e9 <unknown>
+#15 0x5d3ee9ad0758 <unknown>
+#16 0x5d3ee9ad08f5 <unknown>
+#17 0x5d3ee9ae5922 <unknown>
+#18 0x70d313eabdeb <unknown>
+#19 0x70d313f3f4dc <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x5d3ee9ae708a <unknown>
+#1 0x5d3ee92da935 <unknown>
+#2 0x5d3ee931bdd1 <unknown>
+#3 0x5d3ee931bfc1 <unknown>
+#4 0x5d3ee935a464 <unknown>
+#5 0x5d3ee9358ae3 <unknown>
+#6 0x5d3ee93583f1 <unknown>
+#7 0x5d3ee9312c27 <unknown>
+#8 0x5d3ee9311f3e <unknown>
+#9 0x5d3ee9312a11 <unknown>
+#10 0x5d3ee9aa8a3c <unknown>
+#11 0x5d3ee9aa727b <unknown>
+#12 0x5d3ee9a91f25 <unknown>
+#13 0x5d3ee9aa7eaa <unknown>
+#14 0x5d3ee9a7a3e9 <unknown>
+#15 0x5d3ee9ad0758 <unknown>
+#16 0x5d3ee9ad08f5 <unknown>
+#17 0x5d3ee9ae5922 <unknown>
+#18 0x70d313eabdeb <unknown>
+#19 0x70d313f3f4dc <unknown>
+
+2026-11-30 10:58:16 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_first_name_2026-11-30_10-58-16.png
+2026-11-30 10:58:16 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-11-30 10:58:16 | INFO     | Conftest                       | TEST END   -> test_missing_first_name | STATUS: FAILED
+2026-11-30 10:58:16 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-11-30 10:58:18 | INFO     | Conftest                       | ======================================================================
+2026-11-30 10:58:18 | INFO     | Conftest                       | TEST START -> test_missing_first_name
+2026-11-30 10:58:18 | INFO     | Conftest                       | ======================================================================
+2026-11-30 10:58:18 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-11-30 10:58:19 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-11-30 10:58:19 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-11-30 10:58:19 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-11-30 10:58:19 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-11-30 10:58:19 | INFO     | LoginPage                      | CLICK -> Login button
+2026-11-30 10:58:19 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-11-30 10:58:19 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-11-30 10:58:40 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-11-30 10:58:40 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x5a0b23d0e08a <unknown>
+#1 0x5a0b23501935 <unknown>
+#2 0x5a0b23542dd1 <unknown>
+#3 0x5a0b23542fc1 <unknown>
+#4 0x5a0b23581464 <unknown>
+#5 0x5a0b2357fae3 <unknown>
+#6 0x5a0b2357f3f1 <unknown>
+#7 0x5a0b23539c27 <unknown>
+#8 0x5a0b23538f3e <unknown>
+#9 0x5a0b23539a11 <unknown>
+#10 0x5a0b23ccfa3c <unknown>
+#11 0x5a0b23cce27b <unknown>
+#12 0x5a0b23cb8f25 <unknown>
+#13 0x5a0b23cceeaa <unknown>
+#14 0x5a0b23ca13e9 <unknown>
+#15 0x5a0b23cf7758 <unknown>
+#16 0x5a0b23cf78f5 <unknown>
+#17 0x5a0b23d0c922 <unknown>
+#18 0x73fd7d2abdeb <unknown>
+#19 0x73fd7d33f4dc <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x5a0b23d0e08a <unknown>
+#1 0x5a0b23501935 <unknown>
+#2 0x5a0b23542dd1 <unknown>
+#3 0x5a0b23542fc1 <unknown>
+#4 0x5a0b23581464 <unknown>
+#5 0x5a0b2357fae3 <unknown>
+#6 0x5a0b2357f3f1 <unknown>
+#7 0x5a0b23539c27 <unknown>
+#8 0x5a0b23538f3e <unknown>
+#9 0x5a0b23539a11 <unknown>
+#10 0x5a0b23ccfa3c <unknown>
+#11 0x5a0b23cce27b <unknown>
+#12 0x5a0b23cb8f25 <unknown>
+#13 0x5a0b23cceeaa <unknown>
+#14 0x5a0b23ca13e9 <unknown>
+#15 0x5a0b23cf7758 <unknown>
+#16 0x5a0b23cf78f5 <unknown>
+#17 0x5a0b23d0c922 <unknown>
+#18 0x73fd7d2abdeb <unknown>
+#19 0x73fd7d33f4dc <unknown>
+
+2026-11-30 10:58:40 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_first_name_2026-11-30_10-58-40.png
+2026-11-30 10:58:40 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-11-30 10:58:40 | INFO     | Conftest                       | TEST END   -> test_missing_first_name | STATUS: FAILED
+2026-11-30 10:58:40 | INFO     | Conftest                       | ----------------------------------------------------------------------
