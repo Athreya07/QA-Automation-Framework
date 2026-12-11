@@ -1,0 +1,95 @@
+2026-12-11 17:30:51 | INFO     | Conftest                       | ======================================================================
+2026-12-11 17:30:51 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2026-12-11 17:30:51 | INFO     | Conftest                       | ======================================================================
+2026-12-11 17:30:51 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-11 17:30:52 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-11 17:30:52 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-11 17:30:52 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-11 17:30:52 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-11 17:30:52 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-11 17:30:52 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-11 17:30:52 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-11 17:31:13 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-12-11 17:31:13 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x570896c1f87a <unknown>
+#1 0x57089640af75 <unknown>
+#2 0x57089644c2f1 <unknown>
+#3 0x57089644c4e1 <unknown>
+#4 0x57089648a984 <unknown>
+#5 0x570896489003 <unknown>
+#6 0x570896488911 <unknown>
+#7 0x570896443147 <unknown>
+#8 0x57089644245e <unknown>
+#9 0x570896442f31 <unknown>
+#10 0x570896be11ac <unknown>
+#11 0x570896bdf9eb <unknown>
+#12 0x570896bca6d8 <unknown>
+#13 0x570896be061a <unknown>
+#14 0x570896bb2fb9 <unknown>
+#15 0x570896c08ff8 <unknown>
+#16 0x570896c09195 <unknown>
+#17 0x570896c1e142 <unknown>
+#18 0x7e3177cabdeb <unknown>
+#19 0x7e3177d3f4dc <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x570896c1f87a <unknown>
+#1 0x57089640af75 <unknown>
+#2 0x57089644c2f1 <unknown>
+#3 0x57089644c4e1 <unknown>
+#4 0x57089648a984 <unknown>
+#5 0x570896489003 <unknown>
+#6 0x570896488911 <unknown>
+#7 0x570896443147 <unknown>
+#8 0x57089644245e <unknown>
+#9 0x570896442f31 <unknown>
+#10 0x570896be11ac <unknown>
+#11 0x570896bdf9eb <unknown>
+#12 0x570896bca6d8 <unknown>
+#13 0x570896be061a <unknown>
+#14 0x570896bb2fb9 <unknown>
+#15 0x570896c08ff8 <unknown>
+#16 0x570896c09195 <unknown>
+#17 0x570896c1e142 <unknown>
+#18 0x7e3177cabdeb <unknown>
+#19 0x7e3177d3f4dc <unknown>
+
+2026-12-11 17:31:13 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_successful_checkout_2026-12-11_17-31-13.png
+2026-12-11 17:31:13 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-11 17:31:13 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: FAILED
+2026-12-11 17:31:13 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-11 17:31:15 | INFO     | Conftest                       | ======================================================================
+2026-12-11 17:31:15 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2026-12-11 17:31:15 | INFO     | Conftest                       | ======================================================================
+2026-12-11 17:31:15 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-11 17:31:16 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-11 17:31:16 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-11 17:31:16 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-11 17:31:16 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-11 17:31:16 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-11 17:31:17 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-11 17:31:17 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-11 17:31:17 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-11 17:31:17 | INFO     | CheckoutPage                   | TYPE -> 'First name field' <- 'Christopher'
+2026-12-11 17:31:17 | INFO     | CheckoutPage                   | TYPE -> 'Last name field' <- 'Green'
+2026-12-11 17:31:17 | INFO     | CheckoutPage                   | TYPE -> 'Postal code field' <- '75214'
+2026-12-11 17:31:17 | INFO     | CheckoutPage                   | CLICK -> Continue button
+2026-12-11 17:31:17 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Item total label' = 'Item total: $29.99'
+2026-12-11 17:31:17 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Tax label' = 'Tax: $2.40'
+2026-12-11 17:31:17 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Total label' = 'Total: $32.39'
+2026-12-11 17:31:17 | INFO     | CheckoutOverviewPage           | CLICK -> Finish button
+2026-12-11 17:31:17 | INFO     | CheckoutCompletePage           | GET TEXT -> 'Order confirmation header' = 'Thank you for your order!'
+2026-12-11 17:31:17 | INFO     | CheckoutCompletePage           | ASSERTION [PASSED] -> Order confirmation header should read 'Thank you for your order!'
+2026-12-11 17:31:17 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-11 17:31:17 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: PASSED
+2026-12-11 17:31:17 | INFO     | Conftest                       | ----------------------------------------------------------------------
