@@ -1,73 +1,73 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"Sorting by 'Name (A to Z)' should return alphabetically ascending names.","121","test_sort_name_a_to_z","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"SQL injection payloads in the login form must not bypass authentication.","406","test_sql_injection_input","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Using the browser back button after logout should not restore an authenticated session view.","698","test_back_button_after_logout","tests","2026-12-11","passed","2026-12-11","TestLogout","test_logout","",""
 "
         Data-driven login test sourced from testdata/login_data.xlsx.
         Validates each row's expected outcome: success | failure | locked.
-        ","410","test_login_data_driven[None-secret_sauce-failure]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","417","test_login_data_driven[locked_out_user-secret_sauce-locked]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","379","test_login_data_driven[standard_user-None-failure]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"XSS payloads in the login form must be handled safely (no script execution, login rejected).","406","test_xss_input","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Adding multiple products should reflect the correct count in the cart badge and cart page.","326","test_add_multiple_products_to_cart","tests","2026-12-11","passed","2026-12-11","TestCart","test_cart","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","374","test_login_data_driven[standard_user-wrong_password-failure]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Cart contents should persist when navigating to the cart page and back.","247","test_cart_persists_across_navigation","tests","2026-12-11","passed","2026-12-11","TestCart","test_cart","",""
-"A user with valid checkout info should be able to complete an order end-to-end.","413","test_successful_checkout","tests","2026-12-11","passed","2026-12-11","TestCheckout","test_checkout","",""
-"Removing a product from the inventory page should clear the cart badge.","10200","test_remove_product_from_cart","tests","2026-12-11","passed","2026-12-11","TestCart","test_cart","",""
-"Every product must have a valid (non-empty) image source.","78","test_product_images_are_present","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"Submitting the form with an empty username should show an error.","327","test_empty_username","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Checkout should be blocked with an error when postal code is missing.","199","test_missing_postal_code","tests","2026-12-11","passed","2026-12-11","TestCheckout","test_checkout","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","367","test_login_data_driven[performance_glitch_user-secret_sauce-success]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Every product must have a positive numeric price.","84","test_product_prices_are_valid","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","397","test_login_data_driven[invalid_user-wrong_password-failure]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Cancelling on the checkout info page should return the user to the cart.","87","test_cancel_checkout","tests","2026-12-11","passed","2026-12-11","TestCheckout","test_checkout","",""
-"Cart badge count should increment/decrement correctly as items are added/removed.","256","test_cart_badge_updates_dynamically","tests","2026-12-11","passed","2026-12-11","TestCart","test_cart","",""
-"Every product must have a non-empty display name.","79","test_product_names_are_not_empty","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"Sorting by 'Name (Z to A)' should return alphabetically descending names.","139","test_sort_name_z_to_a","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"A locked-out user should be blocked from logging in with a clear error.","396","test_locked_out_user","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","418","test_login_data_driven[visual_user-secret_sauce-success]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"
-        Data-driven login test sourced from testdata/login_data.xlsx.
-        Validates each row's expected outcome: success | failure | locked.
-        ","415","test_login_data_driven[standard_user-secret_sauce-success]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Checkout should be blocked with an error when first name is missing.","210","test_missing_first_name","tests","2026-12-11","passed","2026-12-11","TestCheckout","test_checkout","",""
-"Login with a valid username but wrong password should fail with an error.","398","test_invalid_login_wrong_password","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Login with a completely unknown username should fail.","378","test_invalid_login_unknown_user","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Sorting by 'Price (high to low)' should return descending prices.","137","test_sort_price_high_to_low","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
-"Submitting the form with an empty password should show an error.","355","test_empty_password","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"A user with valid credentials should reach the Inventory page.","431","test_valid_login","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
+        ","5514","test_login_data_driven[performance_glitch_user-secret_sauce-success]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Cart contents should persist when navigating to the cart page and back.","328","test_cart_persists_across_navigation","tests","2026-12-12","passed","2026-12-12","TestCart","test_cart","",""
+"Sorting by 'Price (low to high)' should return ascending prices.","195","test_sort_price_low_to_high","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
 "
         After logout, directly navigating to /inventory.html should NOT
         display the inventory page (session must be invalidated).
-        ","718","test_session_invalid_after_logout","tests","2026-12-11","passed","2026-12-11","TestLogout","test_logout","",""
-"Adding a single product should update the cart badge to 1.","230","test_add_single_product_to_cart","tests","2026-12-11","passed","2026-12-11","TestCart","test_cart","",""
-"Sorting by 'Price (low to high)' should return ascending prices.","136","test_sort_price_low_to_high","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
+        ","769","test_session_invalid_after_logout","tests","2026-12-12","passed","2026-12-12","TestLogout","test_logout","",""
+"Login with a valid username but wrong password should fail with an error.","520","test_invalid_login_wrong_password","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Checkout should be blocked with an error when first name is missing.","265","test_missing_first_name","tests","2026-12-12","passed","2026-12-12","TestCheckout","test_checkout","",""
 "
         Data-driven login test sourced from testdata/login_data.xlsx.
         Validates each row's expected outcome: success | failure | locked.
-        ","426","test_login_data_driven[problem_user-secret_sauce-success]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
-"Checkout should be blocked with an error when last name is missing.","210","test_missing_last_name","tests","2026-12-11","passed","2026-12-11","TestCheckout","test_checkout","",""
-"Logging out should return the user to the login page.","683","test_logout_successfully","tests","2026-12-11","passed","2026-12-11","TestLogout","test_logout","",""
-"Inventory page should display exactly 6 products for the standard user.","58","test_product_count","tests","2026-12-11","passed","2026-12-11","TestInventory","test_inventory","",""
+        ","552","test_login_data_driven[visual_user-secret_sauce-success]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Cancelling on the checkout info page should return the user to the cart.","121","test_cancel_checkout","tests","2026-12-12","passed","2026-12-12","TestCheckout","test_checkout","",""
+"Every product must have a positive numeric price.","118","test_product_prices_are_valid","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"Sorting by 'Name (Z to A)' should return alphabetically descending names.","212","test_sort_name_z_to_a","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
 "
         Data-driven login test sourced from testdata/login_data.xlsx.
         Validates each row's expected outcome: success | failure | locked.
-        ","390","test_login_data_driven[error_user-secret_sauce-success]","tests","2026-12-11","passed","2026-12-11","TestLogin","test_login","",""
+        ","512","test_login_data_driven[standard_user-wrong_password-failure]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Using the browser back button after logout should not restore an authenticated session view.","731","test_back_button_after_logout","tests","2026-12-12","passed","2026-12-12","TestLogout","test_logout","",""
+"Inventory page should display exactly 6 products for the standard user.","72","test_product_count","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"Submitting the form with an empty username should show an error.","445","test_empty_username","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Adding a single product should update the cart badge to 1.","261","test_add_single_product_to_cart","tests","2026-12-12","passed","2026-12-12","TestCart","test_cart","",""
+"Every product must have a valid (non-empty) image source.","101","test_product_images_are_present","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"XSS payloads in the login form must be handled safely (no script execution, login rejected).","543","test_xss_input","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","506","test_login_data_driven[problem_user-secret_sauce-success]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Login with a completely unknown username should fail.","469","test_invalid_login_unknown_user","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","497","test_login_data_driven[invalid_user-wrong_password-failure]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Cart badge count should increment/decrement correctly as items are added/removed.","329","test_cart_badge_updates_dynamically","tests","2026-12-12","passed","2026-12-12","TestCart","test_cart","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","487","test_login_data_driven[standard_user-None-failure]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","508","test_login_data_driven[standard_user-secret_sauce-success]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","502","test_login_data_driven[locked_out_user-secret_sauce-locked]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Checkout should be blocked with an error when last name is missing.","261","test_missing_last_name","tests","2026-12-12","passed","2026-12-12","TestCheckout","test_checkout","",""
+"Removing a product from the inventory page should clear the cart badge.","10246","test_remove_product_from_cart","tests","2026-12-12","passed","2026-12-12","TestCart","test_cart","",""
+"Every product must have a non-empty display name.","104","test_product_names_are_not_empty","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"A user with valid credentials should reach the Inventory page.","519","test_valid_login","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"A locked-out user should be blocked from logging in with a clear error.","498","test_locked_out_user","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Sorting by 'Price (high to low)' should return descending prices.","201","test_sort_price_high_to_low","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"Adding multiple products should reflect the correct count in the cart badge and cart page.","429","test_add_multiple_products_to_cart","tests","2026-12-12","passed","2026-12-12","TestCart","test_cart","",""
+"Logging out should return the user to the login page.","714","test_logout_successfully","tests","2026-12-12","passed","2026-12-12","TestLogout","test_logout","",""
+"Submitting the form with an empty password should show an error.","409","test_empty_password","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","532","test_login_data_driven[error_user-secret_sauce-success]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Sorting by 'Name (A to Z)' should return alphabetically ascending names.","148","test_sort_name_a_to_z","tests","2026-12-12","passed","2026-12-12","TestInventory","test_inventory","",""
+"SQL injection payloads in the login form must not bypass authentication.","476","test_sql_injection_input","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"Checkout should be blocked with an error when postal code is missing.","300","test_missing_postal_code","tests","2026-12-12","passed","2026-12-12","TestCheckout","test_checkout","",""
+"
+        Data-driven login test sourced from testdata/login_data.xlsx.
+        Validates each row's expected outcome: success | failure | locked.
+        ","471","test_login_data_driven[None-secret_sauce-failure]","tests","2026-12-12","passed","2026-12-12","TestLogin","test_login","",""
+"A user with valid checkout info should be able to complete an order end-to-end.","460","test_successful_checkout","tests","2026-12-12","passed","2026-12-12","TestCheckout","test_checkout","",""
