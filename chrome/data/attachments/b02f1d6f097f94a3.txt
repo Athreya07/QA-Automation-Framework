@@ -1,0 +1,31 @@
+2026-12-13 15:23:39 | INFO     | Conftest                       | ======================================================================
+2026-12-13 15:23:39 | INFO     | Conftest                       | TEST START -> test_cart_persists_across_navigation
+2026-12-13 15:23:39 | INFO     | Conftest                       | ======================================================================
+2026-12-13 15:23:39 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-13 15:23:40 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-13 15:23:40 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-13 15:23:40 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-13 15:23:40 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-13 15:23:40 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-13 15:23:40 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-13 15:23:40 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-13 15:23:41 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_cart_persists_across_navigation_2026-12-13_15-23-40.png
+2026-12-13 15:23:41 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-13 15:23:41 | INFO     | Conftest                       | TEST END   -> test_cart_persists_across_navigation | STATUS: FAILED
+2026-12-13 15:23:41 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-13 15:23:43 | INFO     | Conftest                       | ======================================================================
+2026-12-13 15:23:43 | INFO     | Conftest                       | TEST START -> test_cart_persists_across_navigation
+2026-12-13 15:23:43 | INFO     | Conftest                       | ======================================================================
+2026-12-13 15:23:43 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-13 15:23:43 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-13 15:23:43 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-13 15:23:45 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-13 15:23:45 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-13 15:23:45 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-13 15:23:45 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-13 15:23:45 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-13 15:23:45 | INFO     | CartPage                       | CLICK -> Continue Shopping button
+2026-12-13 15:23:45 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_cart_persists_across_navigation_2026-12-13_15-23-45.png
+2026-12-13 15:23:45 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-13 15:23:45 | INFO     | Conftest                       | TEST END   -> test_cart_persists_across_navigation | STATUS: FAILED
+2026-12-13 15:23:45 | INFO     | Conftest                       | ----------------------------------------------------------------------
