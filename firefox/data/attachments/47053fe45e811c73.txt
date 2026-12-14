@@ -1,0 +1,8 @@
+2026-12-14 16:44:58 | INFO     | Conftest                       | ======================================================================
+2026-12-14 16:44:58 | INFO     | Conftest                       | TEST START -> test_remove_product_from_cart
+2026-12-14 16:44:58 | INFO     | Conftest                       | ======================================================================
+2026-12-14 16:44:58 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2026-12-14 16:45:01 | INFO     | Conftest                       | ======================================================================
+2026-12-14 16:45:01 | INFO     | Conftest                       | TEST START -> test_remove_product_from_cart
+2026-12-14 16:45:01 | INFO     | Conftest                       | ======================================================================
+2026-12-14 16:45:01 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
