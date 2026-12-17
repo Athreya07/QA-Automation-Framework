@@ -1,0 +1,142 @@
+2026-12-17 08:01:49 | INFO     | Conftest                       | ======================================================================
+2026-12-17 08:01:49 | INFO     | Conftest                       | TEST START -> test_cancel_checkout
+2026-12-17 08:01:49 | INFO     | Conftest                       | ======================================================================
+2026-12-17 08:01:49 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-17 08:01:49 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-17 08:01:49 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-17 08:01:49 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-17 08:01:49 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-17 08:01:49 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-17 08:01:49 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-17 08:01:49 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-17 08:01:50 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-17 08:02:11 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'cancel')
+2026-12-17 08:02:11 | ERROR    | CheckoutPage                   | EXCEPTION -> Failed to click element: Cancel button | TimeoutException: Message: 
+Stacktrace:
+#0 0x60fc2349c87a <unknown>
+#1 0x60fc22c87f75 <unknown>
+#2 0x60fc22cc92f1 <unknown>
+#3 0x60fc22cc94e1 <unknown>
+#4 0x60fc22d07984 <unknown>
+#5 0x60fc22d06003 <unknown>
+#6 0x60fc22d05911 <unknown>
+#7 0x60fc22cc0147 <unknown>
+#8 0x60fc22cbf45e <unknown>
+#9 0x60fc22cbff31 <unknown>
+#10 0x60fc2345e1ac <unknown>
+#11 0x60fc2345c9eb <unknown>
+#12 0x60fc234476d8 <unknown>
+#13 0x60fc2345d61a <unknown>
+#14 0x60fc2342ffb9 <unknown>
+#15 0x60fc23485ff8 <unknown>
+#16 0x60fc23486195 <unknown>
+#17 0x60fc2349b142 <unknown>
+#18 0x725b830abdeb <unknown>
+#19 0x725b8313f4dc <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x60fc2349c87a <unknown>
+#1 0x60fc22c87f75 <unknown>
+#2 0x60fc22cc92f1 <unknown>
+#3 0x60fc22cc94e1 <unknown>
+#4 0x60fc22d07984 <unknown>
+#5 0x60fc22d06003 <unknown>
+#6 0x60fc22d05911 <unknown>
+#7 0x60fc22cc0147 <unknown>
+#8 0x60fc22cbf45e <unknown>
+#9 0x60fc22cbff31 <unknown>
+#10 0x60fc2345e1ac <unknown>
+#11 0x60fc2345c9eb <unknown>
+#12 0x60fc234476d8 <unknown>
+#13 0x60fc2345d61a <unknown>
+#14 0x60fc2342ffb9 <unknown>
+#15 0x60fc23485ff8 <unknown>
+#16 0x60fc23486195 <unknown>
+#17 0x60fc2349b142 <unknown>
+#18 0x725b830abdeb <unknown>
+#19 0x725b8313f4dc <unknown>
+
+2026-12-17 08:02:11 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_cancel_checkout_2026-12-17_08-02-11.png
+2026-12-17 08:02:11 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-17 08:02:11 | INFO     | Conftest                       | TEST END   -> test_cancel_checkout | STATUS: FAILED
+2026-12-17 08:02:11 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-17 08:02:13 | INFO     | Conftest                       | ======================================================================
+2026-12-17 08:02:13 | INFO     | Conftest                       | TEST START -> test_cancel_checkout
+2026-12-17 08:02:13 | INFO     | Conftest                       | ======================================================================
+2026-12-17 08:02:13 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-17 08:02:13 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-17 08:02:13 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-17 08:02:13 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-17 08:02:13 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-17 08:02:14 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-17 08:02:14 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-17 08:02:14 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-17 08:02:14 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-17 08:02:35 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'cancel')
+2026-12-17 08:02:35 | ERROR    | CheckoutPage                   | EXCEPTION -> Failed to click element: Cancel button | TimeoutException: Message: 
+Stacktrace:
+#0 0x57adaef7787a <unknown>
+#1 0x57adae762f75 <unknown>
+#2 0x57adae7a42f1 <unknown>
+#3 0x57adae7a44e1 <unknown>
+#4 0x57adae7e2984 <unknown>
+#5 0x57adae7e1003 <unknown>
+#6 0x57adae7e0911 <unknown>
+#7 0x57adae79b147 <unknown>
+#8 0x57adae79a45e <unknown>
+#9 0x57adae79af31 <unknown>
+#10 0x57adaef391ac <unknown>
+#11 0x57adaef379eb <unknown>
+#12 0x57adaef226d8 <unknown>
+#13 0x57adaef3861a <unknown>
+#14 0x57adaef0afb9 <unknown>
+#15 0x57adaef60ff8 <unknown>
+#16 0x57adaef61195 <unknown>
+#17 0x57adaef76142 <unknown>
+#18 0x7b9a502abdeb <unknown>
+#19 0x7b9a5033f4dc <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x57adaef7787a <unknown>
+#1 0x57adae762f75 <unknown>
+#2 0x57adae7a42f1 <unknown>
+#3 0x57adae7a44e1 <unknown>
+#4 0x57adae7e2984 <unknown>
+#5 0x57adae7e1003 <unknown>
+#6 0x57adae7e0911 <unknown>
+#7 0x57adae79b147 <unknown>
+#8 0x57adae79a45e <unknown>
+#9 0x57adae79af31 <unknown>
+#10 0x57adaef391ac <unknown>
+#11 0x57adaef379eb <unknown>
+#12 0x57adaef226d8 <unknown>
+#13 0x57adaef3861a <unknown>
+#14 0x57adaef0afb9 <unknown>
+#15 0x57adaef60ff8 <unknown>
+#16 0x57adaef61195 <unknown>
+#17 0x57adaef76142 <unknown>
+#18 0x7b9a502abdeb <unknown>
+#19 0x7b9a5033f4dc <unknown>
+
+2026-12-17 08:02:35 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_cancel_checkout_2026-12-17_08-02-35.png
+2026-12-17 08:02:35 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-17 08:02:35 | INFO     | Conftest                       | TEST END   -> test_cancel_checkout | STATUS: FAILED
+2026-12-17 08:02:35 | INFO     | Conftest                       | ----------------------------------------------------------------------
