@@ -1,0 +1,70 @@
+2026-12-24 08:10:50 | INFO     | Conftest                       | ======================================================================
+2026-12-24 08:10:50 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2026-12-24 08:10:50 | INFO     | Conftest                       | ======================================================================
+2026-12-24 08:10:50 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-24 08:10:51 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-24 08:10:51 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-24 08:10:51 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-24 08:10:51 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-24 08:10:51 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-24 08:10:52 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-24 08:10:52 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-24 08:11:13 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-12-24 08:11:13 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x5650916c2eaa <unknown>
+#1 0x565090f06b15 <unknown>
+#2 0x565090f49141 <unknown>
+#3 0x565090f49341 <unknown>
+#4 0x565090f86474 <unknown>
+#5 0x565090f84ae3 <unknown>
+#6 0x565090f842f9 <unknown>
+#7 0x565090f3fec7 <unknown>
+#8 0x565090f3f1df <unknown>
+#9 0x565090f3fcb1 <unknown>
+#10 0x56509167d47c <unknown>
+#11 0x5650916855fb <unknown>
+#12 0x56509166e968 <unknown>
+#13 0x56509168622e <unknown>
+#14 0x5650916568e9 <unknown>
+#15 0x5650916ad758 <unknown>
+#16 0x5650916ad8f9 <unknown>
+#17 0x5650916c153e <unknown>
+#18 0x7f98f84abf2b <unknown>
+#19 0x7f98f853f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x5650916c2eaa <unknown>
+#1 0x565090f06b15 <unknown>
+#2 0x565090f49141 <unknown>
+#3 0x565090f49341 <unknown>
+#4 0x565090f86474 <unknown>
+#5 0x565090f84ae3 <unknown>
+#6 0x565090f842f9 <unknown>
+#7 0x565090f3fec7 <unknown>
+#8 0x565090f3f1df <unknown>
+#9 0x565090f3fcb1 <unknown>
+#10 0x56509167d47c <unknown>
+#11 0x5650916855fb <unknown>
+#12 0x56509166e968 <unknown>
+#13 0x56509168622e <unknown>
+#14 0x5650916568e9 <unknown>
+#15 0x5650916ad758 <unknown>
+#16 0x5650916ad8f9 <unknown>
+#17 0x5650916c153e <unknown>
+#18 0x7f98f84abf2b <unknown>
+#19 0x7f98f853f65c <unknown>
+
+2026-12-24 08:11:13 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_successful_checkout_2026-12-24_08-11-13.png
+2026-12-24 08:11:13 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-24 08:11:13 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: FAILED
+2026-12-24 08:11:13 | INFO     | Conftest                       | ----------------------------------------------------------------------
