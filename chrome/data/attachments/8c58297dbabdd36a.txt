@@ -1,0 +1,89 @@
+2026-12-27 08:05:15 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:05:15 | INFO     | Conftest                       | TEST START -> test_missing_first_name
+2026-12-27 08:05:15 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:05:15 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-27 08:05:16 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-27 08:05:16 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-27 08:05:16 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-27 08:05:16 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-27 08:05:16 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-27 08:05:16 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-27 08:05:17 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-27 08:05:38 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-12-27 08:05:38 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x55968a5f9eaa <unknown>
+#1 0x559689e3db15 <unknown>
+#2 0x559689e80141 <unknown>
+#3 0x559689e80341 <unknown>
+#4 0x559689ebd474 <unknown>
+#5 0x559689ebbae3 <unknown>
+#6 0x559689ebb2f9 <unknown>
+#7 0x559689e76ec7 <unknown>
+#8 0x559689e761df <unknown>
+#9 0x559689e76cb1 <unknown>
+#10 0x55968a5b447c <unknown>
+#11 0x55968a5bc5fb <unknown>
+#12 0x55968a5a5968 <unknown>
+#13 0x55968a5bd22e <unknown>
+#14 0x55968a58d8e9 <unknown>
+#15 0x55968a5e4758 <unknown>
+#16 0x55968a5e48f9 <unknown>
+#17 0x55968a5f853e <unknown>
+#18 0x7fc7408abf2b <unknown>
+#19 0x7fc74093f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x55968a5f9eaa <unknown>
+#1 0x559689e3db15 <unknown>
+#2 0x559689e80141 <unknown>
+#3 0x559689e80341 <unknown>
+#4 0x559689ebd474 <unknown>
+#5 0x559689ebbae3 <unknown>
+#6 0x559689ebb2f9 <unknown>
+#7 0x559689e76ec7 <unknown>
+#8 0x559689e761df <unknown>
+#9 0x559689e76cb1 <unknown>
+#10 0x55968a5b447c <unknown>
+#11 0x55968a5bc5fb <unknown>
+#12 0x55968a5a5968 <unknown>
+#13 0x55968a5bd22e <unknown>
+#14 0x55968a58d8e9 <unknown>
+#15 0x55968a5e4758 <unknown>
+#16 0x55968a5e48f9 <unknown>
+#17 0x55968a5f853e <unknown>
+#18 0x7fc7408abf2b <unknown>
+#19 0x7fc74093f65c <unknown>
+
+2026-12-27 08:05:38 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_first_name_2026-12-27_08-05-38.png
+2026-12-27 08:05:38 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:05:38 | INFO     | Conftest                       | TEST END   -> test_missing_first_name | STATUS: FAILED
+2026-12-27 08:05:38 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:05:40 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:05:40 | INFO     | Conftest                       | TEST START -> test_missing_first_name
+2026-12-27 08:05:40 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:05:40 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-27 08:05:40 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-27 08:05:40 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-27 08:05:41 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-27 08:05:41 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-27 08:05:41 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-27 08:05:41 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-27 08:05:41 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-27 08:05:41 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-27 08:05:41 | INFO     | CheckoutPage                   | TYPE -> 'Last name field' <- 'Doe'
+2026-12-27 08:05:41 | INFO     | CheckoutPage                   | TYPE -> 'Postal code field' <- '12345'
+2026-12-27 08:05:41 | INFO     | CheckoutPage                   | CLICK -> Continue button
+2026-12-27 08:05:41 | INFO     | CheckoutPage                   | GET TEXT -> 'Checkout error message' = 'Error: First Name is required'
+2026-12-27 08:05:41 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:05:41 | INFO     | Conftest                       | TEST END   -> test_missing_first_name | STATUS: PASSED
+2026-12-27 08:05:41 | INFO     | Conftest                       | ----------------------------------------------------------------------

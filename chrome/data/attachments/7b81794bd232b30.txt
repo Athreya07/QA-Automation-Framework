@@ -1,0 +1,141 @@
+2026-12-27 08:04:28 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:04:28 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2026-12-27 08:04:28 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:04:28 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-27 08:04:29 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-27 08:04:29 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-27 08:04:29 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-27 08:04:29 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-27 08:04:29 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-27 08:04:30 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-27 08:04:30 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-27 08:04:30 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-27 08:04:51 | ERROR    | WaitUtils                      | Timeout waiting for element to be VISIBLE: ('id', 'first-name')
+2026-12-27 08:04:51 | ERROR    | CheckoutPage                   | EXCEPTION -> Failed to type into element: First name field | TimeoutException: Message: 
+Stacktrace:
+#0 0x55ae018aeeaa <unknown>
+#1 0x55ae010f2b15 <unknown>
+#2 0x55ae01135141 <unknown>
+#3 0x55ae01135341 <unknown>
+#4 0x55ae01172474 <unknown>
+#5 0x55ae01170ae3 <unknown>
+#6 0x55ae011702f9 <unknown>
+#7 0x55ae0112bec7 <unknown>
+#8 0x55ae0112b1df <unknown>
+#9 0x55ae0112bcb1 <unknown>
+#10 0x55ae0186947c <unknown>
+#11 0x55ae018715fb <unknown>
+#12 0x55ae0185a968 <unknown>
+#13 0x55ae0187222e <unknown>
+#14 0x55ae018428e9 <unknown>
+#15 0x55ae01899758 <unknown>
+#16 0x55ae018998f9 <unknown>
+#17 0x55ae018ad53e <unknown>
+#18 0x7f7bf50abf2b <unknown>
+#19 0x7f7bf513f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 70, in type_text
+    element = self.wait.wait_for_visible(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 34, in wait_for_visible
+    return self.wait.until(EC.visibility_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x55ae018aeeaa <unknown>
+#1 0x55ae010f2b15 <unknown>
+#2 0x55ae01135141 <unknown>
+#3 0x55ae01135341 <unknown>
+#4 0x55ae01172474 <unknown>
+#5 0x55ae01170ae3 <unknown>
+#6 0x55ae011702f9 <unknown>
+#7 0x55ae0112bec7 <unknown>
+#8 0x55ae0112b1df <unknown>
+#9 0x55ae0112bcb1 <unknown>
+#10 0x55ae0186947c <unknown>
+#11 0x55ae018715fb <unknown>
+#12 0x55ae0185a968 <unknown>
+#13 0x55ae0187222e <unknown>
+#14 0x55ae018428e9 <unknown>
+#15 0x55ae01899758 <unknown>
+#16 0x55ae018998f9 <unknown>
+#17 0x55ae018ad53e <unknown>
+#18 0x7f7bf50abf2b <unknown>
+#19 0x7f7bf513f65c <unknown>
+
+2026-12-27 08:04:51 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_successful_checkout_2026-12-27_08-04-51.png
+2026-12-27 08:04:51 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:04:51 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: FAILED
+2026-12-27 08:04:51 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:04:53 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:04:53 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2026-12-27 08:04:53 | INFO     | Conftest                       | ======================================================================
+2026-12-27 08:04:53 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-27 08:04:53 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-27 08:04:53 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-27 08:04:54 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-27 08:04:54 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-27 08:04:54 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-27 08:04:54 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-27 08:04:54 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-27 08:05:15 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'checkout')
+2026-12-27 08:05:15 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Checkout button | TimeoutException: Message: 
+Stacktrace:
+#0 0x565229559eaa <unknown>
+#1 0x565228d9db15 <unknown>
+#2 0x565228de0141 <unknown>
+#3 0x565228de0341 <unknown>
+#4 0x565228e1d474 <unknown>
+#5 0x565228e1bae3 <unknown>
+#6 0x565228e1b2f9 <unknown>
+#7 0x565228dd6ec7 <unknown>
+#8 0x565228dd61df <unknown>
+#9 0x565228dd6cb1 <unknown>
+#10 0x56522951447c <unknown>
+#11 0x56522951c5fb <unknown>
+#12 0x565229505968 <unknown>
+#13 0x56522951d22e <unknown>
+#14 0x5652294ed8e9 <unknown>
+#15 0x565229544758 <unknown>
+#16 0x5652295448f9 <unknown>
+#17 0x56522955853e <unknown>
+#18 0x7f6f80aabf2b <unknown>
+#19 0x7f6f80b3f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x565229559eaa <unknown>
+#1 0x565228d9db15 <unknown>
+#2 0x565228de0141 <unknown>
+#3 0x565228de0341 <unknown>
+#4 0x565228e1d474 <unknown>
+#5 0x565228e1bae3 <unknown>
+#6 0x565228e1b2f9 <unknown>
+#7 0x565228dd6ec7 <unknown>
+#8 0x565228dd61df <unknown>
+#9 0x565228dd6cb1 <unknown>
+#10 0x56522951447c <unknown>
+#11 0x56522951c5fb <unknown>
+#12 0x565229505968 <unknown>
+#13 0x56522951d22e <unknown>
+#14 0x5652294ed8e9 <unknown>
+#15 0x565229544758 <unknown>
+#16 0x5652295448f9 <unknown>
+#17 0x56522955853e <unknown>
+#18 0x7f6f80aabf2b <unknown>
+#19 0x7f6f80b3f65c <unknown>
+
+2026-12-27 08:05:15 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_successful_checkout_2026-12-27_08-05-15.png
+2026-12-27 08:05:15 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-27 08:05:15 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: FAILED
+2026-12-27 08:05:15 | INFO     | Conftest                       | ----------------------------------------------------------------------
