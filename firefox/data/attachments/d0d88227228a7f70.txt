@@ -1,0 +1,8 @@
+2026-12-28 09:15:13 | INFO     | Conftest                       | ======================================================================
+2026-12-28 09:15:13 | INFO     | Conftest                       | TEST START -> test_login_data_driven[visual_user-secret_sauce-success]
+2026-12-28 09:15:13 | INFO     | Conftest                       | ======================================================================
+2026-12-28 09:15:13 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2026-12-28 09:15:15 | INFO     | Conftest                       | ======================================================================
+2026-12-28 09:15:15 | INFO     | Conftest                       | TEST START -> test_login_data_driven[visual_user-secret_sauce-success]
+2026-12-28 09:15:15 | INFO     | Conftest                       | ======================================================================
+2026-12-28 09:15:15 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
