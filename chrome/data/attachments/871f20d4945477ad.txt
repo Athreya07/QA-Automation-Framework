@@ -1,0 +1,90 @@
+2026-12-29 09:01:58 | INFO     | Conftest                       | ======================================================================
+2026-12-29 09:01:58 | INFO     | Conftest                       | TEST START -> test_missing_last_name
+2026-12-29 09:01:58 | INFO     | Conftest                       | ======================================================================
+2026-12-29 09:01:58 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-29 09:01:58 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-29 09:01:58 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-29 09:01:58 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-29 09:01:58 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-29 09:01:58 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-29 09:01:58 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-29 09:01:58 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-29 09:01:59 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-29 09:02:20 | ERROR    | WaitUtils                      | Timeout waiting for element to be VISIBLE: ('id', 'first-name')
+2026-12-29 09:02:20 | ERROR    | CheckoutPage                   | EXCEPTION -> Failed to type into element: First name field | TimeoutException: Message: 
+Stacktrace:
+#0 0x555b819b7eaa <unknown>
+#1 0x555b811fbb15 <unknown>
+#2 0x555b8123e141 <unknown>
+#3 0x555b8123e341 <unknown>
+#4 0x555b8127b474 <unknown>
+#5 0x555b81279ae3 <unknown>
+#6 0x555b812792f9 <unknown>
+#7 0x555b81234ec7 <unknown>
+#8 0x555b812341df <unknown>
+#9 0x555b81234cb1 <unknown>
+#10 0x555b8197247c <unknown>
+#11 0x555b8197a5fb <unknown>
+#12 0x555b81963968 <unknown>
+#13 0x555b8197b22e <unknown>
+#14 0x555b8194b8e9 <unknown>
+#15 0x555b819a2758 <unknown>
+#16 0x555b819a28f9 <unknown>
+#17 0x555b819b653e <unknown>
+#18 0x7fb15e4abf2b <unknown>
+#19 0x7fb15e53f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 70, in type_text
+    element = self.wait.wait_for_visible(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 34, in wait_for_visible
+    return self.wait.until(EC.visibility_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x555b819b7eaa <unknown>
+#1 0x555b811fbb15 <unknown>
+#2 0x555b8123e141 <unknown>
+#3 0x555b8123e341 <unknown>
+#4 0x555b8127b474 <unknown>
+#5 0x555b81279ae3 <unknown>
+#6 0x555b812792f9 <unknown>
+#7 0x555b81234ec7 <unknown>
+#8 0x555b812341df <unknown>
+#9 0x555b81234cb1 <unknown>
+#10 0x555b8197247c <unknown>
+#11 0x555b8197a5fb <unknown>
+#12 0x555b81963968 <unknown>
+#13 0x555b8197b22e <unknown>
+#14 0x555b8194b8e9 <unknown>
+#15 0x555b819a2758 <unknown>
+#16 0x555b819a28f9 <unknown>
+#17 0x555b819b653e <unknown>
+#18 0x7fb15e4abf2b <unknown>
+#19 0x7fb15e53f65c <unknown>
+
+2026-12-29 09:02:20 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_last_name_2026-12-29_09-02-20.png
+2026-12-29 09:02:20 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-29 09:02:20 | INFO     | Conftest                       | TEST END   -> test_missing_last_name | STATUS: FAILED
+2026-12-29 09:02:20 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-29 09:02:22 | INFO     | Conftest                       | ======================================================================
+2026-12-29 09:02:22 | INFO     | Conftest                       | TEST START -> test_missing_last_name
+2026-12-29 09:02:22 | INFO     | Conftest                       | ======================================================================
+2026-12-29 09:02:22 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2026-12-29 09:02:22 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2026-12-29 09:02:22 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2026-12-29 09:02:22 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2026-12-29 09:02:23 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2026-12-29 09:02:23 | INFO     | LoginPage                      | CLICK -> Login button
+2026-12-29 09:02:23 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2026-12-29 09:02:23 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2026-12-29 09:02:23 | INFO     | CartPage                       | CLICK -> Checkout button
+2026-12-29 09:02:23 | INFO     | CheckoutPage                   | TYPE -> 'First name field' <- 'John'
+2026-12-29 09:02:23 | INFO     | CheckoutPage                   | TYPE -> 'Postal code field' <- '12345'
+2026-12-29 09:02:23 | INFO     | CheckoutPage                   | CLICK -> Continue button
+2026-12-29 09:02:33 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_last_name_2026-12-29_09-02-33.png
+2026-12-29 09:02:33 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2026-12-29 09:02:33 | INFO     | Conftest                       | TEST END   -> test_missing_last_name | STATUS: FAILED
+2026-12-29 09:02:33 | INFO     | Conftest                       | ----------------------------------------------------------------------
