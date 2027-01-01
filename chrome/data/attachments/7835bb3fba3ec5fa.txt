@@ -1,0 +1,86 @@
+2027-01-01 09:11:14 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:11:14 | INFO     | Conftest                       | TEST START -> test_cart_persists_across_navigation
+2027-01-01 09:11:14 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:11:14 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2027-01-01 09:11:14 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2027-01-01 09:11:14 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-01 09:11:15 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-01 09:11:15 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-01 09:11:15 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-01 09:11:15 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2027-01-01 09:11:15 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2027-01-01 09:11:36 | ERROR    | WaitUtils                      | Timeout waiting for element to be CLICKABLE: ('id', 'continue-shopping')
+2027-01-01 09:11:36 | ERROR    | CartPage                       | EXCEPTION -> Failed to click element: Continue Shopping button | TimeoutException: Message: 
+Stacktrace:
+#0 0x55f6be98aeaa <unknown>
+#1 0x55f6be1ceb15 <unknown>
+#2 0x55f6be211141 <unknown>
+#3 0x55f6be211341 <unknown>
+#4 0x55f6be24e474 <unknown>
+#5 0x55f6be24cae3 <unknown>
+#6 0x55f6be24c2f9 <unknown>
+#7 0x55f6be207ec7 <unknown>
+#8 0x55f6be2071df <unknown>
+#9 0x55f6be207cb1 <unknown>
+#10 0x55f6be94547c <unknown>
+#11 0x55f6be94d5fb <unknown>
+#12 0x55f6be936968 <unknown>
+#13 0x55f6be94e22e <unknown>
+#14 0x55f6be91e8e9 <unknown>
+#15 0x55f6be975758 <unknown>
+#16 0x55f6be9758f9 <unknown>
+#17 0x55f6be98953e <unknown>
+#18 0x7efec2cabf2b <unknown>
+#19 0x7efec2d3f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 49, in click
+    element = self.wait.wait_for_clickable(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 42, in wait_for_clickable
+    return self.wait.until(EC.element_to_be_clickable(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x55f6be98aeaa <unknown>
+#1 0x55f6be1ceb15 <unknown>
+#2 0x55f6be211141 <unknown>
+#3 0x55f6be211341 <unknown>
+#4 0x55f6be24e474 <unknown>
+#5 0x55f6be24cae3 <unknown>
+#6 0x55f6be24c2f9 <unknown>
+#7 0x55f6be207ec7 <unknown>
+#8 0x55f6be2071df <unknown>
+#9 0x55f6be207cb1 <unknown>
+#10 0x55f6be94547c <unknown>
+#11 0x55f6be94d5fb <unknown>
+#12 0x55f6be936968 <unknown>
+#13 0x55f6be94e22e <unknown>
+#14 0x55f6be91e8e9 <unknown>
+#15 0x55f6be975758 <unknown>
+#16 0x55f6be9758f9 <unknown>
+#17 0x55f6be98953e <unknown>
+#18 0x7efec2cabf2b <unknown>
+#19 0x7efec2d3f65c <unknown>
+
+2027-01-01 09:11:36 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_cart_persists_across_navigation_2027-01-01_09-11-36.png
+2027-01-01 09:11:36 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-01 09:11:36 | INFO     | Conftest                       | TEST END   -> test_cart_persists_across_navigation | STATUS: FAILED
+2027-01-01 09:11:36 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-01 09:11:38 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:11:38 | INFO     | Conftest                       | TEST START -> test_cart_persists_across_navigation
+2027-01-01 09:11:38 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:11:38 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2027-01-01 09:11:39 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2027-01-01 09:11:39 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-01 09:11:39 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-01 09:11:39 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-01 09:11:39 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-01 09:11:39 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2027-01-01 09:11:39 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2027-01-01 09:11:39 | INFO     | CartPage                       | CLICK -> Continue Shopping button
+2027-01-01 09:11:39 | INFO     | InventoryPage                  | GET TEXT -> 'Cart badge' = '1'
+2027-01-01 09:11:39 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-01 09:11:39 | INFO     | Conftest                       | TEST END   -> test_cart_persists_across_navigation | STATUS: PASSED
+2027-01-01 09:11:39 | INFO     | Conftest                       | ----------------------------------------------------------------------

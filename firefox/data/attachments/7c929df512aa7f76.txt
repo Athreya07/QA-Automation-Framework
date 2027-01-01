@@ -1,0 +1,13 @@
+2027-01-01 09:12:17 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:12:17 | INFO     | Conftest                       | TEST START -> test_login_data_driven[problem_user-secret_sauce-success]
+2027-01-01 09:12:17 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:12:17 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2027-01-01 09:12:19 | INFO     | DriverFactory                  | BROWSER LAUNCH -> FIREFOX driver initialized
+2027-01-01 09:12:19 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-01 09:12:19 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'problem_user'
+2027-01-01 09:12:19 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-01 09:12:19 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-01 09:12:19 | INFO     | LoginPage                      | ASSERTION [PASSED] -> Expected successful login for user 'problem_user'
+2027-01-01 09:12:19 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-01 09:12:19 | INFO     | Conftest                       | TEST END   -> test_login_data_driven[problem_user-secret_sauce-success] | STATUS: PASSED
+2027-01-01 09:12:19 | INFO     | Conftest                       | ----------------------------------------------------------------------

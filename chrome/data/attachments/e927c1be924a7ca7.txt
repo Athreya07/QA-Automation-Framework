@@ -1,0 +1,71 @@
+2027-01-01 09:13:59 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:13:59 | INFO     | Conftest                       | TEST START -> test_missing_postal_code
+2027-01-01 09:13:59 | INFO     | Conftest                       | ======================================================================
+2027-01-01 09:13:59 | INFO     | DriverFactory                  | Initializing 'chrome' driver | headless=True
+2027-01-01 09:13:59 | INFO     | DriverFactory                  | BROWSER LAUNCH -> CHROME driver initialized
+2027-01-01 09:13:59 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-01 09:13:59 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-01 09:13:59 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-01 09:14:00 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-01 09:14:00 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2027-01-01 09:14:00 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2027-01-01 09:14:00 | INFO     | CartPage                       | CLICK -> Checkout button
+2027-01-01 09:14:21 | ERROR    | WaitUtils                      | Timeout waiting for element to be VISIBLE: ('id', 'first-name')
+2027-01-01 09:14:21 | ERROR    | CheckoutPage                   | EXCEPTION -> Failed to type into element: First name field | TimeoutException: Message: 
+Stacktrace:
+#0 0x556c8e24deaa <unknown>
+#1 0x556c8da91b15 <unknown>
+#2 0x556c8dad4141 <unknown>
+#3 0x556c8dad4341 <unknown>
+#4 0x556c8db11474 <unknown>
+#5 0x556c8db0fae3 <unknown>
+#6 0x556c8db0f2f9 <unknown>
+#7 0x556c8dacaec7 <unknown>
+#8 0x556c8daca1df <unknown>
+#9 0x556c8dacacb1 <unknown>
+#10 0x556c8e20847c <unknown>
+#11 0x556c8e2105fb <unknown>
+#12 0x556c8e1f9968 <unknown>
+#13 0x556c8e21122e <unknown>
+#14 0x556c8e1e18e9 <unknown>
+#15 0x556c8e238758 <unknown>
+#16 0x556c8e2388f9 <unknown>
+#17 0x556c8e24c53e <unknown>
+#18 0x7f8fd38abf2b <unknown>
+#19 0x7f8fd393f65c <unknown>
+Traceback (most recent call last):
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/pages/base_page.py", line 70, in type_text
+    element = self.wait.wait_for_visible(locator)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/QA-Automation-Framework/QA-Automation-Framework/utilities/wait_utils.py", line 34, in wait_for_visible
+    return self.wait.until(EC.visibility_of_element_located(locator))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/selenium/webdriver/support/wait.py", line 105, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+#0 0x556c8e24deaa <unknown>
+#1 0x556c8da91b15 <unknown>
+#2 0x556c8dad4141 <unknown>
+#3 0x556c8dad4341 <unknown>
+#4 0x556c8db11474 <unknown>
+#5 0x556c8db0fae3 <unknown>
+#6 0x556c8db0f2f9 <unknown>
+#7 0x556c8dacaec7 <unknown>
+#8 0x556c8daca1df <unknown>
+#9 0x556c8dacacb1 <unknown>
+#10 0x556c8e20847c <unknown>
+#11 0x556c8e2105fb <unknown>
+#12 0x556c8e1f9968 <unknown>
+#13 0x556c8e21122e <unknown>
+#14 0x556c8e1e18e9 <unknown>
+#15 0x556c8e238758 <unknown>
+#16 0x556c8e2388f9 <unknown>
+#17 0x556c8e24c53e <unknown>
+#18 0x7f8fd38abf2b <unknown>
+#19 0x7f8fd393f65c <unknown>
+
+2027-01-01 09:14:21 | INFO     | ScreenshotUtils                | Screenshot captured: /home/runner/work/QA-Automation-Framework/QA-Automation-Framework/screenshots/test_missing_postal_code_2027-01-01_09-14-21.png
+2027-01-01 09:14:21 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-01 09:14:21 | INFO     | Conftest                       | TEST END   -> test_missing_postal_code | STATUS: FAILED
+2027-01-01 09:14:21 | INFO     | Conftest                       | ----------------------------------------------------------------------
