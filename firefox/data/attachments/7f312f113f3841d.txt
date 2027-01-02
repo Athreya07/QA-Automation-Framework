@@ -1,0 +1,19 @@
+2027-01-02 08:45:11 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:45:11 | INFO     | Conftest                       | TEST START -> test_missing_postal_code
+2027-01-02 08:45:11 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:45:11 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2027-01-02 08:45:13 | INFO     | DriverFactory                  | BROWSER LAUNCH -> FIREFOX driver initialized
+2027-01-02 08:45:13 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-02 08:45:14 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-02 08:45:14 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-02 08:45:14 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-02 08:45:14 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2027-01-02 08:45:14 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2027-01-02 08:45:15 | INFO     | CartPage                       | CLICK -> Checkout button
+2027-01-02 08:45:15 | INFO     | CheckoutPage                   | TYPE -> 'First name field' <- 'John'
+2027-01-02 08:45:15 | INFO     | CheckoutPage                   | TYPE -> 'Last name field' <- 'Doe'
+2027-01-02 08:45:15 | INFO     | CheckoutPage                   | CLICK -> Continue button
+2027-01-02 08:45:15 | INFO     | CheckoutPage                   | GET TEXT -> 'Checkout error message' = 'Error: Postal Code is required'
+2027-01-02 08:45:15 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-02 08:45:15 | INFO     | Conftest                       | TEST END   -> test_missing_postal_code | STATUS: PASSED
+2027-01-02 08:45:15 | INFO     | Conftest                       | ----------------------------------------------------------------------

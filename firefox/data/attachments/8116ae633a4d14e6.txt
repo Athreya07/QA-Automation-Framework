@@ -1,0 +1,25 @@
+2027-01-02 08:44:59 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:44:59 | INFO     | Conftest                       | TEST START -> test_successful_checkout
+2027-01-02 08:44:59 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:44:59 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2027-01-02 08:45:01 | INFO     | DriverFactory                  | BROWSER LAUNCH -> FIREFOX driver initialized
+2027-01-02 08:45:01 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-02 08:45:01 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-02 08:45:01 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-02 08:45:01 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-02 08:45:01 | INFO     | InventoryPage                  | Added product to cart: Sauce Labs Backpack
+2027-01-02 08:45:02 | INFO     | InventoryPage                  | CLICK -> Cart icon
+2027-01-02 08:45:02 | INFO     | CartPage                       | CLICK -> Checkout button
+2027-01-02 08:45:02 | INFO     | CheckoutPage                   | TYPE -> 'First name field' <- 'William'
+2027-01-02 08:45:02 | INFO     | CheckoutPage                   | TYPE -> 'Last name field' <- 'Griffith'
+2027-01-02 08:45:02 | INFO     | CheckoutPage                   | TYPE -> 'Postal code field' <- '50294'
+2027-01-02 08:45:02 | INFO     | CheckoutPage                   | CLICK -> Continue button
+2027-01-02 08:45:02 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Item total label' = 'Item total: $29.99'
+2027-01-02 08:45:02 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Tax label' = 'Tax: $2.40'
+2027-01-02 08:45:02 | INFO     | CheckoutOverviewPage           | GET TEXT -> 'Total label' = 'Total: $32.39'
+2027-01-02 08:45:02 | INFO     | CheckoutOverviewPage           | CLICK -> Finish button
+2027-01-02 08:45:02 | INFO     | CheckoutCompletePage           | GET TEXT -> 'Order confirmation header' = 'Thank you for your order!'
+2027-01-02 08:45:02 | INFO     | CheckoutCompletePage           | ASSERTION [PASSED] -> Order confirmation header should read 'Thank you for your order!'
+2027-01-02 08:45:02 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-02 08:45:02 | INFO     | Conftest                       | TEST END   -> test_successful_checkout | STATUS: PASSED
+2027-01-02 08:45:02 | INFO     | Conftest                       | ----------------------------------------------------------------------

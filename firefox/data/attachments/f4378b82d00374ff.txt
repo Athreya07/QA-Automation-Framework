@@ -1,0 +1,12 @@
+2027-01-02 08:45:26 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:45:26 | INFO     | Conftest                       | TEST START -> test_product_images_are_present
+2027-01-02 08:45:26 | INFO     | Conftest                       | ======================================================================
+2027-01-02 08:45:26 | INFO     | DriverFactory                  | Initializing 'firefox' driver | headless=True
+2027-01-02 08:45:29 | INFO     | DriverFactory                  | BROWSER LAUNCH -> FIREFOX driver initialized
+2027-01-02 08:45:29 | INFO     | LoginPage                      | Navigating to URL: https://www.saucedemo.com/
+2027-01-02 08:45:29 | INFO     | LoginPage                      | TYPE -> 'Username field' <- 'standard_user'
+2027-01-02 08:45:29 | INFO     | LoginPage                      | TYPE -> 'Password field' <- '****'
+2027-01-02 08:45:29 | INFO     | LoginPage                      | CLICK -> Login button
+2027-01-02 08:45:30 | INFO     | Conftest                       | ----------------------------------------------------------------------
+2027-01-02 08:45:30 | INFO     | Conftest                       | TEST END   -> test_product_images_are_present | STATUS: PASSED
+2027-01-02 08:45:30 | INFO     | Conftest                       | ----------------------------------------------------------------------
